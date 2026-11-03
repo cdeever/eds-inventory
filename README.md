@@ -28,6 +28,8 @@ as EdS is. Nothing builds the repository as a whole.
 | `deploy` | onto EdS's services workload | `make image load unit library WHERE=builder` |
 | `docs` | Hugo, the hugo-book theme | `make server` |
 
+From Windows, work in WSL2: the Developer Guide's *From Windows* says why and how.
+
 After a fresh clone:
 
 ```bash

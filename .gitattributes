@@ -1,0 +1,5 @@
+# One line ending everywhere, LF, whatever the checkout: a Windows clone with
+# core.autocrlf would otherwise write CRLF into the Makefiles and load.sh,
+# which make and bash misread, and change the image's eds.source hash, so the
+# deploy would send it again.
+* text=auto eol=lf
