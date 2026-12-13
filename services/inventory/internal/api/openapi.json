@@ -92,7 +92,7 @@
     "/v1/albums/find": {
       "get": {
         "summary": "Albums by title, whoever they are by",
-        "description": "Each artist's album nearest the title, if 0.90 or nearer, nearest first, then by artist. For an album asked for without its artist (EdS ADR-0055): one artist is the album, more are a question.",
+        "description": "Each artist's album nearest the title, if 0.90 or nearer, nearest first, then by artist. For an album asked for without its artist (EdS ADR-0056): one artist is the album, more are a question.",
         "parameters": [
           { "name": "title", "in": "query", "required": true, "schema": { "type": "string" } }
         ],

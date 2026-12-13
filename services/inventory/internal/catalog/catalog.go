@@ -106,7 +106,7 @@ type AlbumMatch struct {
 
 // FindAlbums are the albums near enough the title, whoever they are by: each
 // artist's nearest, nearest first, then by artist. EdS asks it for an album
-// said without its artist (EdS ADR-0055), and plays it only if one artist
+// said without its artist (EdS ADR-0056), and plays it only if one artist
 // has it.
 func (c *Catalog) FindAlbums(title string) []AlbumMatch {
 	var out []AlbumMatch
